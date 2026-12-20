@@ -11,7 +11,7 @@ import { pageHead } from "@/lib/seo";
 
 const title = "Ooty Cab & Traveller Rental — Our Fleet | Rashe Holidays";
 const description =
-  "Compare our Ooty fleet: sedan (4), Innova Crysta and HyCross (7), Tavera (9), Traveller (12) and Urbania (16). Every vehicle comes with a hill-trained driver.";
+  "Compare our Ooty fleet: sedan and Honda Amaze (4), Innova HyCross (7), Tavera (9), Traveller (12) and Urbania (16). Every vehicle comes with a hill-trained driver.";
 
 export const Route = createFileRoute("/vehicles/")({
   validateSearch: vehiclesSearchSchema,

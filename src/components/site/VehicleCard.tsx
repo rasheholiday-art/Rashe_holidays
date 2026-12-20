@@ -40,7 +40,7 @@ export function VehicleCard({ vehicle, className }: { vehicle: Vehicle; classNam
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="min-w-0">
           <h3 className="truncate text-xl font-semibold tracking-tight">{v.name}</h3>
-          <p className="mt-0.5 text-sm text-muted-foreground">{v.tagline}</p>
+          <p className="mt-0.5 text-sm text-muted-foreground">{v.cardTagline ?? v.tagline}</p>
         </div>
 
         <ul className="mt-5 grid grid-cols-3 gap-2 text-center text-[11px] font-semibold text-muted-foreground">

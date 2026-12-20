@@ -7,11 +7,11 @@ import footerLogo from "@/assets/footer-logo.png";
 
 // Slugs must exist in `vehicles` (src/data/site.ts) or the link 404s.
 const fleetLinks = [
-  { slug: "crysta", label: "Innova Crysta (7 Seater)" },
   { slug: "hycross", label: "Innova HyCross (7 Seater)" },
   { slug: "tempo-traveller", label: "Traveller (12 Seater)" },
   { slug: "urbania", label: "Urbania (16 Seater)" },
   { slug: "sedan", label: "Sedan (4 Seater)" },
+  { slug: "honda-amaze", label: "Honda Amaze (4 Seater)" },
 ];
 
 export function Footer() {

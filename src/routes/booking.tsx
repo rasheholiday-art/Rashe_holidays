@@ -6,7 +6,7 @@ import { pageHead } from "@/lib/seo";
 
 const title = "Book a Taxi in Ooty — Quick Booking Request | Rashe Holidays";
 const description =
-  "Book a sedan, Innova Crysta, HyCross, Tavera, Traveller or Urbania in Ooty. Send a request and our team will contact you within 15 minutes.";
+  "Book a sedan, Honda Amaze, Innova HyCross, Tavera, Traveller or Urbania in Ooty. Send a request and our team will contact you within 15 minutes.";
 
 export const Route = createFileRoute("/booking")({
   validateSearch: bookingSearchSchema,

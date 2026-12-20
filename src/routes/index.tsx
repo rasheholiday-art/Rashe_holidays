@@ -36,7 +36,7 @@ const heroSlides = [
 
 const title = "Ooty Taxi, Cab & Traveller Booking | Rashe Holidays";
 const description =
-  "Ooty taxi & cab service: sedan, Innova Crysta, HyCross, Tavera, Traveller and Urbania with hill-trained drivers. Nilgiris sightseeing and airport transfers.";
+  "Ooty taxi & cab service: sedan, Honda Amaze, Innova HyCross, Tavera, Traveller and Urbania with hill-trained drivers. Nilgiris sightseeing and airport transfers.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

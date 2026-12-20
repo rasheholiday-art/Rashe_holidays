@@ -1,6 +1,6 @@
 import sedanImg from "@/assets/vehicles/sedan.png";
 import taveraImg from "@/assets/vehicles/tavera.png";
-import crystaImg from "@/assets/vehicles/crysta.png";
+import amazeImg from "@/assets/vehicles/honda-amaze.png";
 import hycrossImg from "@/assets/vehicles/hycross.png";
 import tempoImg from "@/assets/vehicles/tempo-traveller.png";
 import urbaniaImg from "@/assets/vehicles/urbania.png";
@@ -58,6 +58,8 @@ export interface Vehicle {
   luggage: "Compact" | "Medium" | "Large" | "Extra Large";
   available: boolean;
   tagline: string;
+  /** Shorter line for vehicle cards; falls back to `tagline`. */
+  cardTagline?: string;
   description: string;
   features: string[];
   whyChoose: string[];
@@ -79,15 +81,15 @@ export const categories: {
       title: "Sedan (4 Seater)",
       seats: 4,
       blurb:
-        "Comfortable and nimble sedan, perfect for couples, solo travelers, small families, and airport transfers.",
+        "Comfortable, nimble sedans including the Honda Amaze, perfect for couples, solo travelers, small families, and airport transfers.",
     },
     {
       id: "7-seater",
-      label: "7 Seater (Crysta / HyCross)",
-      title: "7 Seater Premium MPV",
+      label: "7 Seater HyCross",
+      title: "Innova HyCross (7 Seater)",
       seats: 7,
       blurb:
-        "Supreme comfort and space with Toyota Innova Crysta & Innova HyCross for family vacations and long ghat journeys.",
+        "Supreme comfort and space with the Toyota Innova HyCross for family vacations and long ghat journeys.",
     },
     {
       id: "9-seater",
@@ -153,6 +155,41 @@ export const vehicles: Vehicle[] = [
     images: [sedanImg],
   },
   {
+    slug: "honda-amaze",
+    name: "Honda Amaze (4 Seater)",
+    shortName: "Honda Amaze",
+    category: "4-seater",
+    categoryLabel: "4 Seater Sedan",
+    type: "4-Seater Sedan",
+    seats: 4,
+    luggage: "Medium",
+    available: true,
+    featured: true,
+    tagline:
+      "A comfortable, easy-going sedan for Nilgiri curves, airport runs and outstation trips",
+    cardTagline: "A comfortable, easy-going sedan for Nilgiri curves and airport runs",
+    description:
+      "Travel in comfort with our Honda Amaze, a compact sedan that suits couples and small families. It has a clean, air-conditioned cabin, relaxed seating and a separate boot for your bags. Your chauffeur knows the hill roads well, so you can sit back and enjoy the view. Book it for Ooty sightseeing, airport and railway transfers, or outstation trips across South India.",
+    features: [
+      "Seating Capacity: 4 Passengers",
+      "Air Conditioned Cabin",
+      "Comfortable Legroom",
+      "Separate Boot for 2 Large Suitcases",
+      "Ideal for Couples & Small Families",
+      "Airport & Railway Transfers",
+      "Smooth Ghat Road Ride",
+    ],
+    whyChoose: [
+      "Compact and steady on winding ghat roads",
+      "Easy to park at busy viewpoints and town centres",
+      "Clean, sanitised interiors on every trip",
+      "Experienced local Nilgiris chauffeur",
+      "Separate boot keeps your luggage out of the cabin",
+    ],
+    suitableFor: ["Couples", "Small Families", "Airport Drops"],
+    images: [amazeImg],
+  },
+  {
     slug: "tavera",
     name: "Tavera (9 Seater)",
     shortName: "Tavera",
@@ -184,39 +221,6 @@ export const vehicles: Vehicle[] = [
     ],
     suitableFor: ["Large Families", "Friends Groups", "Sightseeing"],
     images: [taveraImg],
-  },
-  {
-    slug: "crysta",
-    name: "Innova Crysta (7 Seater)",
-    shortName: "Innova Crysta",
-    category: "7-seater",
-    categoryLabel: "7 Seater Premium",
-    type: "7-Seater Premium MPV",
-    seats: 7,
-    luggage: "Large",
-    available: true,
-    featured: true,
-    tagline: "The undisputed king of comfortable long-distance highway & hill travel",
-    description:
-      "Travel in supreme comfort with the Toyota Innova Crysta. Renowned for plush captain seating, low NVH levels, and unmatched road stability across ghats and outstation highways.",
-    features: [
-      "Seating Capacity: 7 Passengers",
-      "Captain Seats with Armrests",
-      "Powerful Dual Air Conditioning",
-      "Ample Luggage Bay",
-      "Superior Highway & Hill Ride",
-      "USB Charging Ports",
-      "Unmatched Passenger Safety",
-    ],
-    whyChoose: [
-      "Top safety rating with reliable braking",
-      "Extraordinary comfort for seniors and kids",
-      "Spacious boot for big luggage trolley bags",
-      "Silent, refined cabin for peaceful travel",
-      "Mastery of Nilgiri mountain ghats",
-    ],
-    suitableFor: ["Family Holidays", "Corporate Travel", "Airport Transfers"],
-    images: [crystaImg],
   },
   {
     slug: "hycross",

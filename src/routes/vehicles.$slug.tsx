@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight, Check, Luggage, Phone, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -13,6 +13,8 @@ import heroImg from "@/assets/hero-ooty.jpg";
 
 export const Route = createFileRoute("/vehicles/$slug")({
   loader: ({ params }) => {
+    // The Crysta left the fleet; keep its old links and search results working.
+    if (params.slug === "crysta") throw redirect({ to: "/vehicles", statusCode: 301 });
     const vehicle = vehicleBySlug(params.slug);
     if (!vehicle) throw notFound();
     return { vehicle };
